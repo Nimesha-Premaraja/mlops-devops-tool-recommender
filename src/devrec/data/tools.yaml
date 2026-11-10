@@ -1,0 +1,243 @@
+# DevOps tool catalog.
+# Each tool needs: name, category, description, keywords, open_source.
+# Add tools here, then run `devrec train` to rebuild the model.
+
+- name: Jenkins
+  category: ci-cd
+  description: Self-hosted automation server for building, testing and deploying code with pipelines defined in a Jenkinsfile.
+  keywords: [ci, continuous integration, build, pipeline, jenkinsfile, self-hosted, automation, plugins]
+  open_source: true
+
+- name: GitHub Actions
+  category: ci-cd
+  description: CI/CD workflows that run directly from a GitHub repository on push, pull request or schedule.
+  keywords: [ci, workflow, github, pull request, build, test, pipeline, yaml, runner]
+  open_source: false
+
+- name: GitLab CI
+  category: ci-cd
+  description: Built-in CI/CD for GitLab repositories using a .gitlab-ci.yml pipeline file and runners.
+  keywords: [ci, pipeline, gitlab, runner, build, test, merge request]
+  open_source: true
+
+- name: Argo CD
+  category: ci-cd
+  description: GitOps continuous delivery for Kubernetes that syncs cluster state from a Git repository.
+  keywords: [gitops, continuous delivery, kubernetes, sync, deploy, git, declarative, drift]
+  open_source: true
+
+- name: Flux
+  category: ci-cd
+  description: GitOps toolkit that keeps Kubernetes clusters in sync with configuration stored in Git.
+  keywords: [gitops, kubernetes, sync, reconcile, deploy, git, helm]
+  open_source: true
+
+- name: Argo Rollouts
+  category: ci-cd
+  description: Progressive delivery controller for Kubernetes supporting canary and blue-green deployments with automated rollback.
+  keywords: [canary, blue green, progressive delivery, rollback, rollout, kubernetes, deployment strategy]
+  open_source: true
+
+- name: Terraform
+  category: infrastructure-as-code
+  description: Declarative infrastructure as code tool to provision cloud resources across AWS, Azure, GCP and more.
+  keywords: [iac, provision, infrastructure, cloud, aws, azure, gcp, hcl, state, vpc, multi-cloud]
+  open_source: true
+
+- name: Pulumi
+  category: infrastructure-as-code
+  description: Infrastructure as code using general-purpose programming languages like Python, TypeScript and Go.
+  keywords: [iac, provision, infrastructure, cloud, python, typescript, code, programming language]
+  open_source: true
+
+- name: AWS CloudFormation
+  category: infrastructure-as-code
+  description: AWS-native infrastructure as code service for provisioning AWS resources from templates.
+  keywords: [iac, aws, template, stack, provision, infrastructure]
+  open_source: false
+
+- name: Ansible
+  category: configuration-management
+  description: Agentless configuration management and automation over SSH using YAML playbooks.
+  keywords: [configuration, playbook, ssh, servers, install packages, configure, automation, agentless, vm]
+  open_source: true
+
+- name: Docker
+  category: containers
+  description: Build, package and run applications in containers using Dockerfiles and images.
+  keywords: [container, image, dockerfile, build image, containerize, package app]
+  open_source: true
+
+- name: Kubernetes
+  category: containers
+  description: Container orchestration platform for deploying, scaling and managing containerized workloads.
+  keywords: [orchestration, container, cluster, pods, scale, deploy, autoscale, k8s]
+  open_source: true
+
+- name: Helm
+  category: containers
+  description: Package manager for Kubernetes that templates and versions application manifests as charts.
+  keywords: [kubernetes, chart, package, template, manifests, release, upgrade, rollback, k8s]
+  open_source: true
+
+- name: Kustomize
+  category: containers
+  description: Template-free customization of Kubernetes YAML manifests using overlays per environment.
+  keywords: [kubernetes, overlay, overlays, manifests, environment, environments, config, configuration, dev, staging, prod, production, no templates, template-free, patch, yaml, k8s]
+  open_source: true
+
+- name: k9s
+  category: containers
+  description: Terminal UI for navigating, observing and debugging Kubernetes clusters.
+  keywords: [kubernetes, terminal, debug, pods, logs, cli, ui, troubleshoot, k8s]
+  open_source: true
+
+- name: Prometheus
+  category: monitoring
+  description: Metrics collection and time-series database with a powerful query language and alerting rules.
+  keywords: [metrics, monitoring, time series, promql, scrape, alerting, cpu, memory, exporter]
+  open_source: true
+
+- name: Grafana
+  category: monitoring
+  description: Dashboards and visualization for metrics, logs and traces from many data sources.
+  keywords: [dashboard, visualize, graphs, metrics, monitoring, charts, panels]
+  open_source: true
+
+- name: Alertmanager
+  category: monitoring
+  description: Routes, groups and silences Prometheus alerts to email, Slack or PagerDuty.
+  keywords: [alerts, notification, slack, pagerduty, on-call, routing, silence]
+  open_source: true
+
+- name: Datadog
+  category: monitoring
+  description: SaaS observability platform for metrics, logs, APM and infrastructure monitoring.
+  keywords: [monitoring, apm, saas, metrics, logs, observability, hosted]
+  open_source: false
+
+- name: Elastic Stack (ELK)
+  category: logging
+  description: Elasticsearch, Logstash and Kibana for centralized log collection, search and analysis.
+  keywords: [logs, centralized logging, search, kibana, elasticsearch, logstash, analyze logs]
+  open_source: true
+
+- name: Grafana Loki
+  category: logging
+  description: Cost-efficient log aggregation that indexes labels only and integrates with Grafana.
+  keywords: [logs, log aggregation, kubernetes logs, labels, cheap, grafana]
+  open_source: true
+
+- name: Fluent Bit
+  category: logging
+  description: Lightweight log and metrics forwarder that ships data from nodes to many backends.
+  keywords: [log shipping, ship logs, logs, forwarder, forward logs, collect logs, node, every node, backend, agent, daemonset, lightweight]
+  open_source: true
+
+- name: OpenTelemetry
+  category: tracing
+  description: Vendor-neutral standard and SDKs for instrumenting applications to emit traces, metrics and logs.
+  keywords: [tracing, instrumentation, sdk, telemetry, spans, vendor neutral, observability]
+  open_source: true
+
+- name: Jaeger
+  category: tracing
+  description: Distributed tracing backend to follow requests across microservices and find latency bottlenecks.
+  keywords: [distributed tracing, microservices, latency, spans, request flow, bottleneck]
+  open_source: true
+
+- name: HashiCorp Vault
+  category: secrets
+  description: Centralized secrets management with dynamic credentials, encryption and access policies.
+  keywords: [secrets, passwords, credentials, api keys, encryption, rotate, dynamic secrets]
+  open_source: true
+
+- name: SOPS
+  category: secrets
+  description: Encrypts secrets inside YAML and JSON files so they can be safely committed to Git.
+  keywords: [encrypt, secrets, git, yaml, kms, files, gitops]
+  open_source: true
+
+- name: External Secrets Operator
+  category: secrets
+  description: Syncs secrets from AWS Secrets Manager, Vault or GCP into Kubernetes Secrets.
+  keywords: [kubernetes, secrets, sync, aws secrets manager, operator, k8s]
+  open_source: true
+
+- name: Trivy
+  category: security
+  description: Scanner for vulnerabilities in container images, filesystems, IaC and Kubernetes.
+  keywords: [scan, vulnerabilities, cve, container image, security, misconfiguration, sbom]
+  open_source: true
+
+- name: SonarQube
+  category: security
+  description: Static code analysis for bugs, code smells and security issues across many languages.
+  keywords: [static analysis, code quality, sast, code smells, bugs, review code]
+  open_source: true
+
+- name: OPA Gatekeeper
+  category: security
+  description: Policy enforcement for Kubernetes using Open Policy Agent and Rego rules.
+  keywords: [policy, policies, compliance, admission controller, rego, enforce rules, block, reject, deny, deployments, resource limits, kubernetes, guardrails]
+  open_source: true
+
+- name: k6
+  category: testing
+  description: Developer-friendly load and performance testing using JavaScript test scripts.
+  keywords: [load test, performance, stress test, api, throughput, javascript, benchmark]
+  open_source: true
+
+- name: Apache JMeter
+  category: testing
+  description: Java-based load testing tool with a GUI for HTTP, database and protocol testing.
+  keywords: [load test, performance, gui, java, http, stress test]
+  open_source: true
+
+- name: Istio
+  category: networking
+  description: Service mesh providing mTLS, traffic routing, retries and observability between microservices.
+  keywords: [service mesh, mtls, traffic management, microservices, routing, sidecar, retries]
+  open_source: true
+
+- name: Linkerd
+  category: networking
+  description: Lightweight, simple service mesh for Kubernetes with automatic mTLS.
+  keywords: [service mesh, mtls, lightweight, kubernetes, microservices]
+  open_source: true
+
+- name: NGINX Ingress Controller
+  category: networking
+  description: Exposes Kubernetes services to external traffic with routing, TLS and load balancing.
+  keywords: [ingress, expose service, load balancer, tls, https, routing, kubernetes]
+  open_source: true
+
+- name: Chaos Mesh
+  category: reliability
+  description: Chaos engineering platform for injecting failures into Kubernetes workloads.
+  keywords: [chaos engineering, failure injection, resilience, kill pods, kubernetes]
+  open_source: true
+
+- name: Kubecost
+  category: cost
+  description: Kubernetes cost monitoring and allocation by namespace, team and workload.
+  keywords: [cost, spend, budget, allocation, kubernetes, finops, optimize cost]
+  open_source: true
+
+- name: Harbor
+  category: artifacts
+  description: Private container registry with image scanning, signing and replication.
+  keywords: [registry, container images, private registry, store images, replication]
+  open_source: true
+
+- name: Sonatype Nexus
+  category: artifacts
+  description: Artifact repository for Maven, npm, PyPI, Docker and other package formats.
+  keywords: [artifact repository, maven, npm, pypi, packages, binaries, store artifacts]
+  open_source: true
+
+- name: Velero
+  category: reliability
+  description: Backup, restore and migration of Kubernetes cluster resources and persistent volumes.
+  keywords: [backup, restore, disaster recovery, migrate cluster, volumes, kubernetes]
+  open_source: true

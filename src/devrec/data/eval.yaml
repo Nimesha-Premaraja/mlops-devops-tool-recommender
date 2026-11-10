@@ -1,0 +1,59 @@
+# Evaluation set: realistic tasks and the tool(s) considered correct.
+# A prediction counts as a hit if ANY expected tool appears in the top-k.
+
+- task: provision a VPC and EC2 instances on AWS
+  expected: [Terraform, AWS CloudFormation, Pulumi]
+- task: write infrastructure in Python instead of HCL
+  expected: [Pulumi]
+- task: install nginx and configure 50 Linux servers over SSH
+  expected: [Ansible]
+- task: run unit tests automatically on every pull request
+  expected: [GitHub Actions, GitLab CI, Jenkins]
+- task: deploy to Kubernetes automatically when I merge to the main branch using GitOps
+  expected: [Argo CD, Flux]
+- task: do a canary release and roll back if errors increase
+  expected: [Argo Rollouts]
+- task: containerize my Node.js app
+  expected: [Docker]
+- task: package my Kubernetes manifests so I can version and upgrade releases
+  expected: [Helm]
+- task: different Kubernetes config for dev staging and prod without templates
+  expected: [Kustomize]
+- task: debug crashing pods from the terminal
+  expected: [k9s]
+- task: collect CPU and memory metrics from my services
+  expected: [Prometheus, Datadog]
+- task: build dashboards to visualize metrics
+  expected: [Grafana]
+- task: send alerts to Slack when a service is down
+  expected: [Alertmanager]
+- task: search and analyze application logs in one place
+  expected: [Elastic Stack (ELK), Grafana Loki]
+- task: ship logs from every node to a backend
+  expected: [Fluent Bit]
+- task: find which microservice is causing high latency
+  expected: [Jaeger, OpenTelemetry]
+- task: store database passwords and API keys securely
+  expected: [HashiCorp Vault]
+- task: commit encrypted secrets to git
+  expected: [SOPS]
+- task: scan Docker images for CVEs before deploying
+  expected: [Trivy]
+- task: check code quality and code smells
+  expected: [SonarQube]
+- task: block deployments that don't have resource limits
+  expected: [OPA Gatekeeper]
+- task: load test my API with 10000 users
+  expected: [k6, Apache JMeter]
+- task: enable mTLS between microservices
+  expected: [Istio, Linkerd]
+- task: expose my service to the internet with HTTPS
+  expected: [NGINX Ingress Controller]
+- task: test resilience by randomly killing pods
+  expected: [Chaos Mesh]
+- task: find out how much each team spends on Kubernetes
+  expected: [Kubecost]
+- task: host a private registry for container images
+  expected: [Harbor]
+- task: backup my Kubernetes cluster and restore it
+  expected: [Velero]
