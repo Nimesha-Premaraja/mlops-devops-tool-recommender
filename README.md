@@ -44,11 +44,3 @@ Models, metrics and run history are stored in `~/.devrec` (override with `DEVREC
 
 The loop is: run `devrec train`, read the misses, improve the catalog (or the model),
 retrain, compare with `devrec history`. Add tests with `pytest`.
-
-## Roadmap
-
-- [ ] Sentence-embedding model (handles synonyms like "monitor" vs "monitoring")
-- [ ] MLflow for experiment tracking, DVC for data versioning
-- [ ] GitHub Actions: run tests + quality gate on every PR
-- [ ] Feedback command (`devrec feedback`) to collect labels from users
-- [ ] LLM re-ranking with explanations
